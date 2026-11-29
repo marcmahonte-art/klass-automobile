@@ -719,44 +719,6 @@
   line-height: 1.6;
 }
 
-/* ------------------------------------------------------------ 7. Citation */
-
-.kl-quote-band {
-  background: var(--kl-ink);
-  color: #fff;
-  padding: 96px 0;
-}
-
-.kl-quote-band .kl-eyebrow {
-  color: #9a968f;
-}
-
-.kl-quote {
-  max-width: 940px;
-  margin: 0;
-  font-size: clamp(20px, 2.2vw, 30px);
-  font-weight: 400;
-  letter-spacing: -0.015em;
-  line-height: 1.45;
-}
-
-.kl-sign {
-  margin: 32px 0 0;
-  color: #fff;
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
-
-.kl-sign span {
-  display: block;
-  margin-top: 8px;
-  color: #9a968f;
-  font-size: 11px;
-  letter-spacing: 0.02em;
-  text-transform: none;
-}
-
 /* ------------------------------------------------------------- 8. Contact */
 
 .kl-contact {
@@ -1119,7 +1081,6 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .kl-quote-band,
   .kl-cta {
     padding: 64px 0;
   }
