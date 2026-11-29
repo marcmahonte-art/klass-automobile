@@ -155,13 +155,13 @@
   display: flex;
   justify-content: center;
   width: 100%;
-  margin-top: clamp(-36px, -4.4vw, -66px);
+  margin-top: clamp(-52px, -6vw, -88px);
   pointer-events: none;
 }
 
 .kl-hero__car {
   display: block;
-  width: min(900px, 96vw);
+  width: min(980px, 98vw);
   height: auto;
   filter: drop-shadow(0 28px 34px rgba(0, 0, 0, 0.88));
 }
@@ -884,7 +884,7 @@
   }
 
   .kl-hero__car {
-    width: min(100%, 680px);
+    width: min(100%, 720px);
   }
 
   .kl-search {
