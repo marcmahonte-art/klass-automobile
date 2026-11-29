@@ -18,6 +18,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
     <link rel="stylesheet" href="/src/runway.css" />
     <link rel="stylesheet" href="/src/sections.css" />
+    <link rel="stylesheet" href="/src/home.css" />
   </head>
   <body class="sy-body sy-home">
     <a class="sy-skip-link" href="#contenu">Aller au contenu</a>
@@ -42,8 +43,343 @@
         </button>
       </div>
     </header>
-    <h1 class="sy-sr-only">KLASS AUTOMOBILES — Vente de véhicules toutes marques.</h1>
-<main id="showroom">
+
+    <main id="contenu">
+      <section class="kl-hero" aria-labelledby="hero-title">
+        <div class="kl-wrap kl-hero__inner">
+          <div class="kl-hero__copy">
+            <p class="kl-hero__eyebrow">Achat &amp; export · Ouagadougou</p>
+            <h1 class="kl-hero__title" id="hero-title">Trouvez votre<br /><em>prochaine voiture.</em></h1>
+            <p class="kl-hero__lead">Véhicules neufs et d’occasion, toutes marques, à Ouaga 2000. Voitures, pick-up, 4x4, utilitaires, camions et engins BTP — livrés en 55 jours.</p>
+
+            <form class="kl-search" data-kl-search role="search" aria-label="Rechercher un véhicule">
+              <div class="kl-search__field">
+                <label for="kl-q">Quel véhicule ?</label>
+                <input id="kl-q" type="search" name="q" placeholder="Toyota, SUV, Camry…" autocomplete="off" />
+              </div>
+              <div class="kl-search__field">
+                <label for="kl-type">Carrosserie</label>
+                <select id="kl-type" name="type">
+                  <option value="">Toutes</option>
+                  <option value="berline">Berline</option>
+                  <option value="suv">SUV</option>
+                  <option value="4x4">4x4 &amp; Pick-up</option>
+                  <option value="citadine">Citadine</option>
+                </select>
+              </div>
+              <div class="kl-search__field">
+                <label for="kl-brand">Marque</label>
+                <select id="kl-brand" name="brand">
+                  <option value="">Toutes</option>
+                  <option value="toyota">Toyota</option>
+                  <option value="changan">Changan</option>
+                  <option value="jetour">Jetour</option>
+                  <option value="landwind">Landwind</option>
+                  <option value="mazda">Mazda</option>
+                  <option value="mercedes">Mercedes-Benz</option>
+                  <option value="skynomad">Skynomad</option>
+                  <option value="zotye">Zotye</option>
+                </select>
+              </div>
+              <button class="kl-search__submit" type="submit">
+                Rechercher
+                <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14M10 1l5 5-5 5" /></svg>
+              </button>
+            </form>
+
+            <div class="kl-chips" role="group" aria-label="Filtrer par carrosserie">
+              <button class="kl-chip" type="button" data-kl-chip="berline">Berlines</button>
+              <button class="kl-chip" type="button" data-kl-chip="suv">SUV</button>
+              <button class="kl-chip" type="button" data-kl-chip="4x4">4x4 &amp; Pick-up</button>
+              <button class="kl-chip" type="button" data-kl-chip="citadine">Citadines</button>
+            </div>
+          </div>
+
+          <div class="kl-hero__stage">
+            <img
+              class="kl-hero__car"
+              src="/src/assets/images/showroom-changan-uni-v.webp"
+              alt="Changan UNI-V, berline fastback gris foncé, vue trois-quarts avant"
+              width="1200"
+              height="760"
+              fetchpriority="high"
+              decoding="async"
+            />
+            <span class="kl-hero__tag"><i aria-hidden="true"></i>Changan UNI-V · disponible au showroom</span>
+          </div>
+        </div>
+
+        <div class="kl-wrap">
+          <div class="kl-stats">
+            <p class="kl-stat"><b>12</b><span>Véhicules<br />disponibles</span></p>
+            <p class="kl-stat"><b>12</b><span>Marques<br />représentées</span></p>
+            <p class="kl-stat"><b>55</b><span>Jours de<br />livraison</span></p>
+            <p class="kl-stat"><b>50 %</b><span>Avance à<br />la commande</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="kl-section kl-section--soft" id="categories" aria-labelledby="categories-title">
+        <div class="kl-wrap">
+          <div class="kl-head">
+            <div>
+              <span class="kl-eyebrow">Choisir par type</span>
+              <h2 class="kl-h2" id="categories-title">Nos catégories</h2>
+            </div>
+            <p class="kl-lead">Parcourez nos véhicules par carrosserie. Les modèles non listés sont commandés sur mesure depuis nos usines partenaires.</p>
+          </div>
+
+          <div class="kl-cats">
+            <button class="kl-cat" type="button" data-kl-chip="berline">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18" /><path d="M5 17v-3.2L7.4 9h9.2L19 13.8V17" /><path d="M7.4 13.8h9.2" /><circle cx="7.8" cy="17.4" r="1.4" /><circle cx="16.2" cy="17.4" r="1.4" /></svg>
+              <span><b>Berlines</b><span>2 véhicules</span></span>
+            </button>
+            <button class="kl-cat" type="button" data-kl-chip="suv">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18" /><path d="M4.6 17v-4.6L7 7.6h10l2.4 4.8V17" /><path d="M7 12.4h10" /><circle cx="7.6" cy="17.4" r="1.5" /><circle cx="16.4" cy="17.4" r="1.5" /></svg>
+              <span><b>SUV</b><span>8 véhicules</span></span>
+            </button>
+            <button class="kl-cat" type="button" data-kl-chip="4x4">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18" /><path d="M4.6 17v-5L7 7.4h10l2.4 4.6V17" /><path d="M7.5 7.4V5.2h9v2.2" /><circle cx="7.6" cy="17.4" r="1.6" /><circle cx="16.4" cy="17.4" r="1.6" /></svg>
+              <span><b>4x4 &amp; Pick-up</b><span>1 véhicule</span></span>
+            </button>
+            <button class="kl-cat" type="button" data-kl-chip="citadine">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 17h15" /><path d="M6 17v-2.8L8 10h8l2 4.2V17" /><path d="M8 13.4h8" /><circle cx="8.4" cy="17.4" r="1.3" /><circle cx="15.6" cy="17.4" r="1.3" /></svg>
+              <span><b>Citadines</b><span>1 véhicule</span></span>
+            </button>
+            <a class="kl-cat" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20recherche%20un%20utilitaire." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18" /><path d="M4 17V8h9l5 4.2V17" /><path d="M13 12.2h5" /><circle cx="7.5" cy="17.4" r="1.4" /><circle cx="16.5" cy="17.4" r="1.4" /></svg>
+              <span><b>Utilitaires</b><span>Sur commande</span></span>
+            </a>
+            <a class="kl-cat" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20recherche%20un%20camion%20ou%20un%20engin%20BTP." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17h20" /><path d="M2 17V9h10v8" /><path d="M12 17v-4h4l3 4" /><circle cx="6" cy="17.4" r="1.4" /><circle cx="16" cy="17.4" r="1.4" /></svg>
+              <span><b>Camions &amp; engins</b><span>Sur commande</span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="kl-section" id="arrivees" aria-labelledby="arrivees-title">
+        <div class="kl-wrap">
+          <div class="kl-head">
+            <div>
+              <span class="kl-eyebrow">Sélection du moment</span>
+              <h2 class="kl-h2" id="arrivees-title">Arrivées récentes,<br />prêtes à rouler.</h2>
+            </div>
+            <p class="kl-lead">Des véhicules sélectionnés et contrôlés, exposés à Ouaga 2000. Le prix et la disponibilité se confirment directement avec l’équipe.</p>
+          </div>
+
+          <div class="kl-tabs" role="group" aria-label="Filtrer les véhicules">
+            <button class="kl-tab" type="button" data-kl-filter="all" aria-pressed="true">Tous <i>12</i></button>
+            <button class="kl-tab" type="button" data-kl-filter="berline" aria-pressed="false">Berlines <i>2</i></button>
+            <button class="kl-tab" type="button" data-kl-filter="suv" aria-pressed="false">SUV <i>8</i></button>
+            <button class="kl-tab" type="button" data-kl-filter="4x4" aria-pressed="false">4x4 <i>1</i></button>
+            <button class="kl-tab" type="button" data-kl-filter="citadine" aria-pressed="false">Citadines <i>1</i></button>
+          </div>
+
+          <div class="kl-grid" data-kl-grid>
+            <article class="kl-card" data-kl-card data-cat="berline" data-brand="toyota" data-search="toyota camry se hybrid berline blanc nacre hybride">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/toyota-camry-se-hybrid.webp" alt="Toyota Camry SE Hybrid, berline blanc nacré" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">Berline</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Toyota Camry SE Hybrid</a></h3>
+                <p class="kl-card__meta">Blanc nacré · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Finition sportive SE, calandre nid d’abeille noire et jantes alliage multibranches.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20la%20Toyota%20Camry%20SE%20Hybrid." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="kl-card" data-kl-card data-cat="berline" data-brand="changan" data-search="changan uni-v berline fastback gris fonce">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/changan-uni-v.webp" alt="Changan UNI-V, berline fastback gris foncé" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">Berline</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Changan UNI-V</a></h3>
+                <p class="kl-card__meta">Gris foncé · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Calandre paramétrique sans cadre, phares LED acérés et bouclier sport.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20la%20Changan%20UNI-V." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="kl-card" data-kl-card data-cat="suv" data-brand="skynomad" data-search="skynomad suv grand gris anthracite">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/skynomad-suv.webp" alt="Skynomad SUV, grand SUV gris anthracite" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">SUV</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Skynomad SUV</a></h3>
+                <p class="kl-card__meta">Gris anthracite · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Signature lumineuse horizontale, poignées affleurantes et jantes bicolores grand diamètre.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20le%20Skynomad%20SUV." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="kl-card" data-kl-card data-cat="suv" data-brand="zotye" data-search="zotye t700 suv blanc pur">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/zotye-t700.webp" alt="Zotye T700, suv blanc pur" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">SUV</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Zotye T700</a></h3>
+                <p class="kl-card__meta">Blanc pur · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Calandre étoilée chromée, optiques LED effilées et barres de toit aluminium.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20le%20Zotye%20T700." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="kl-card" data-kl-card data-cat="suv" data-brand="mazda" data-search="mazda cx-5 suv noir profond">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/mazda-cx-5.webp" alt="Mazda CX-5, SUV noir profond" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">SUV</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Mazda CX-5</a></h3>
+                <p class="kl-card__meta">Noir profond · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Teinte noir brillant, entourage de calandre chromé et jantes alliage 5 branches doubles.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20le%20Mazda%20CX-5." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="kl-card" data-kl-card data-cat="suv" data-brand="mazda" data-search="mazda cx-3 awd suv gris métallisé">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/mazda-cx-3-awd.webp" alt="Mazda CX-3 AWD, suv gris métallisé" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">SUV</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Mazda CX-3 AWD</a></h3>
+                <p class="kl-card__meta">Gris métallisé · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Transmission intégrale AWD, calandre chromée Kodo et passages de roue noirs mats.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20le%20Mazda%20CX-3%20AWD." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="kl-card" data-kl-card data-cat="suv" data-brand="landwind" data-search="landwind x7 2.0t suv compact or bronze metallise">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/landwind-x7-2-0t.webp" alt="Landwind X7 2.0T, SUV compact or bronze métallisé" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">SUV</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Landwind X7 2.0T</a></h3>
+                <p class="kl-card__meta">Or / Bronze métallisé · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Carrosserie bronze doré, montants de toit noir laqué et jantes bicolores.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20le%20Landwind%20X7%202.0T." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="kl-card" data-kl-card data-cat="suv" data-brand="landwind" data-search="landwind x5 suv blanc pur">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/landwind-x5.webp" alt="Landwind X5, suv blanc pur" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">SUV</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Landwind X5</a></h3>
+                <p class="kl-card__meta">Blanc pur · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Calandre à barrettes chromées, rétroviseurs noirs et sabot de protection avant.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20le%20Landwind%20X5." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="kl-card" data-kl-card data-cat="suv" data-brand="mercedes" data-search="mercedes-benz gle suv coupe bleu cyan">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/mercedes-benz-gle.webp" alt="Mercedes-Benz GLE, SUV coupé bleu cyan" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">SUV</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Mercedes-Benz GLE</a></h3>
+                <p class="kl-card__meta">Bleu cyan · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Silhouette coupé, toit panoramique sombre et jantes multiples noires.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20le%20Mercedes-Benz%20GLE." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="kl-card" data-kl-card data-cat="4x4" data-brand="jetour" data-search="jetour traveller t2 4x4 tout-terrain blanc noir">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/jetour-traveller-t2.webp" alt="Jetour Traveller T2, 4x4 tout-terrain blanc et noir" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">4x4</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Jetour Traveller T2</a></h3>
+                <p class="kl-card__meta">Blanc &amp; Noir · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Design baroudeur angulaire, galerie de toit avec rampes LED et pneus tout-terrain.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20le%20Jetour%20Traveller%20T2." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="kl-card" data-kl-card data-cat="citadine" data-brand="toyota" data-search="toyota yaris l citadine compacte blanc pur">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/toyota-yaris-l.webp" alt="Toyota Yaris L, citadine compacte blanc pur" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">Citadine</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Toyota Yaris L</a></h3>
+                <p class="kl-card__meta">Blanc pur · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Silhouette compacte 5 portes, calandre trapézoïdale noire et jantes argentées.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20la%20Toyota%20Yaris%20L." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="kl-card" data-kl-card data-cat="suv" data-brand="zotye" data-search="zotye t700 2017 suv rouge">
+              <div class="kl-card__media">
+                <img src="/src/assets/images/catalogue/zotye-t700-2017-rouge.webp" alt="Zotye T700 2017, suv rouge" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="kl-card__tag">SUV</span>
+              </div>
+              <div class="kl-card__body">
+                <h3 class="kl-card__title"><a href="catalogue.html">Zotye T700 2017</a></h3>
+                <p class="kl-card__meta">Rouge · Exposition Ouaga 2000</p>
+                <p class="kl-card__desc">Carrosserie rouge, calandre à motif chromé et protections noires.</p>
+                <div class="kl-card__foot">
+                  <span class="kl-card__price">Prix sur demande</span>
+                  <a class="kl-card__cta" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20des%20informations%20sur%20le%20Zotye%20T700%202017." target="_blank" rel="noopener noreferrer">Demander <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="kl-empty" data-kl-empty hidden>Aucun véhicule ne correspond à cette recherche. <a class="sy-link" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20recherche%20un%20v%C3%A9hicule%20pr%C3%A9cis." target="_blank" rel="noopener noreferrer">Dites-nous ce que vous cherchez</a> : nous le commandons pour vous.</p>
+
+          <div class="kl-listings__foot">
+            <p class="kl-listings__count" data-kl-count>12 véhicules affichés sur 12</p>
+            <a class="sy-btn sy-btn--ghost" href="catalogue.html">Voir tout le catalogue</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="kl-runway" aria-label="Le Showroom — configurateur">
       <runway-section
         id="Runway-showroom-maison-auto"
         class="rw rw--add-icon rw--popup rw--list has-dividers has-border"
@@ -572,168 +908,199 @@
           </div>
         </div>
       </runway-section>
-    </main>
-    <section class="sy-section sy-section--tight sy-section--ivory" aria-label="À propos du showroom">
-      <div class="sy-wrap">
-        <p class="sy-note">Les véhicules sont réellement disponibles, configurez pour lancer une commande.</p>
-      </div>
-    </section>
-    <section id="a-propos-klass" class="sy-section sy-about" aria-labelledby="about-title">
-      <div class="sy-wrap sy-about-inner">
-        <figure class="sy-about-media">
-          <img src="/src/assets/images/klass-facade.jpg" alt="Façade du showroom KLASS AUTOMOBILES à Ouaga 2000, Ouagadougou" width="1200" height="1450" />
-        </figure>
-        <div class="sy-about-content">
-          <span class="sy-eyebrow">À propos</span>
-          <h2 class="sy-h2" id="about-title">KLASS AUTOMOBILES, vente de véhicules toutes marques.</h2>
-          <p class="sy-lead">Spécialisés dans la vente et l’exportation de véhicules neufs et d’occasion à Ouagadougou : voitures, pick-up, 4x4, utilitaires, camions, engins BTP et agricoles.</p>
-          <p class="sy-about-text">Notre équipe vous accompagne à Ouaga 2000 dans le choix de votre véhicule et répond directement à vos demandes.</p>
-          <a class="sy-btn sy-btn--primary" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20commander%20une%20voiture." target="_blank" rel="noopener noreferrer">Commandez une voiture</a>
-        </div>
-      </div>
-    </section>
-    <section id="nous-trouver" class="sy-section sy-section--ivory" aria-labelledby="nous-trouver-title">
-      <div class="sy-wrap sy-location-layout">
-        <aside class="sy-location-brand" aria-label="KLASS AUTOMOBILES">
-          <img class="sy-location-logo" src="/src/assets/images/klass-logo-officiel.png" alt="Logo officiel KLASS AUTOMOBILES — Vente de véhicules toutes marques" width="900" height="900" />
-        </aside>
-        <div class="sy-location-main">
-          <div class="sy-section-head sy-location-heading">
+      </section>
+
+      <section class="kl-section kl-section--soft" id="comment-ca-marche" aria-labelledby="etapes-title">
+        <div class="kl-wrap">
+          <div class="kl-head">
             <div>
-              <span class="sy-eyebrow">Showroom &amp; Contact</span>
-              <h2 class="sy-h2" id="nous-trouver-title">Nous trouver</h2>
+              <span class="kl-eyebrow">Comment ça marche</span>
+              <h2 class="kl-h2" id="etapes-title">Quatre étapes,<br />zéro mauvaise surprise.</h2>
             </div>
-            <p class="sy-lead">Situés à Ouaga 2000, en face de la Caisse Nationale d’Assurance Maladie Universelle (Secteur 15, Ouagadougou).</p>
+            <p class="kl-lead">De la première visite à la remise des clés, tout est cadré à l’avance : le modèle, le prix, le délai et les contrôles.</p>
           </div>
-          <div class="sy-grid sy-grid--2 sy-location-grid">
-            <article class="sy-location">
-              <div class="sy-location-head">
-                <span class="sy-location-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12Z" /><circle cx="12" cy="9" r="2.5" /></svg>
-                </span>
-                <div>
-                  <h3>KLASS AUTOMOBILES — Ouaga 2000</h3>
-                  <span class="sy-location-tag">En face de la CNAMU</span>
-                </div>
-              </div>
-              <p class="sy-location-service">Parcelle 07, lot 04, section ND, Secteur 15 · 02 BP 5792 Ouagadougou 02</p>
-              <div class="sy-location-actions">
-                <a class="sy-btn sy-btn--primary" href="https://wa.me/22667868580" target="_blank" rel="noopener noreferrer">WhatsApp · +226 67 86 85 80</a>
-                <a class="sy-btn sy-btn--ghost" href="tel:+22652358585">Appeler · +226 52 35 85 85</a>
+
+          <div class="kl-steps">
+            <div class="kl-step">
+              <span class="kl-step__num">01</span>
+              <h3>Choisissez</h3>
+              <p>Parcourez le showroom et le catalogue, ou dites-nous directement le modèle que vous cherchez.</p>
+            </div>
+            <div class="kl-step">
+              <span class="kl-step__num">02</span>
+              <h3>Configurez</h3>
+              <p>Motorisation, état, budget, couleur : quatre critères suffisent pour cadrer votre demande.</p>
+            </div>
+            <div class="kl-step">
+              <span class="kl-step__num">03</span>
+              <h3>Réservez</h3>
+              <p>Versez une avance de 50 % : nous lançons la commande auprès de nos usines partenaires.</p>
+            </div>
+            <div class="kl-step">
+              <span class="kl-step__num">04</span>
+              <h3>Recevez</h3>
+              <p>Sous 55 jours, votre véhicule arrive contrôlé et prêt à rouler à Ouaga 2000.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="kl-section" id="pourquoi-klass" aria-labelledby="pourquoi-title">
+        <div class="kl-wrap">
+          <div class="kl-head">
+            <div>
+              <span class="kl-eyebrow">Pourquoi KLASS</span>
+              <h2 class="kl-h2" id="pourquoi-title">Un achat simple,<br />un interlocuteur unique.</h2>
+            </div>
+            <p class="kl-lead">La référence pour l’achat et l’exportation de véhicules toutes marques au Burkina Faso.</p>
+          </div>
+
+          <div class="kl-why">
+            <article class="kl-why__item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12Z" /><circle cx="12" cy="9" r="2.5" /></svg>
+              <div>
+                <h3>Showroom à Ouaga 2000</h3>
+                <p>Un espace d’exposition en face de la CNAMU, secteur 15, pour voir les véhicules en vrai.</p>
               </div>
             </article>
-            <article class="sy-location">
-              <div class="sy-location-head">
-                <span class="sy-location-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M3 15l1.5-5h15L21 15v2H3v-2Z" /><path d="M5 17v2h3v-2M16 17v2h3v-2" /><circle cx="7" cy="15" r="1" /><circle cx="17" cy="15" r="1" /></svg>
-                </span>
-                <div>
-                  <h3>Commande sur mesure</h3>
-                  <span class="sy-location-tag">Livraison sous 55 jours</span>
-                </div>
+            <article class="kl-why__item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3z" /><path d="M8 7V4h8v3M3 12h18" /></svg>
+              <div>
+                <h3>Toutes marques &amp; catégories</h3>
+                <p>Voitures, pick-up, 4x4, utilitaires, camions, engins BTP et agricoles.</p>
               </div>
-              <p class="sy-location-service">Versez une avance de 50 % et nous lançons votre commande avec tous les contrôles qualité effectués.</p>
-              <div class="sy-location-actions">
-                <button class="sy-btn sy-btn--primary" type="button" data-quote-open data-subject="Commande sur mesure (50% d'avance)">Lancer une commande</button>
+            </article>
+            <article class="kl-why__item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h11l5 4v6H4z" /><path d="M15 8v4h5" /><circle cx="8" cy="18" r="1.6" /><circle cx="17" cy="18" r="1.6" /></svg>
+              <div>
+                <h3>Commande sur mesure</h3>
+                <p>Un modèle absent du showroom ? Nous le commandons pour vous, neuf ou d’occasion.</p>
+              </div>
+            </article>
+            <article class="kl-why__item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-3.4 7-9V5l-7-3-7 3v7c0 5.6 7 9 7 9Z" /><path d="m9 12 2 2 4-4" /></svg>
+              <div>
+                <h3>Contrôles qualité</h3>
+                <p>Chaque véhicule est vérifié avant la livraison, pour votre sécurité et votre confort.</p>
+              </div>
+            </article>
+            <article class="kl-why__item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h13v10H3z" /><path d="M16 10h3l2 3v4h-5" /><circle cx="7" cy="18" r="1.6" /><circle cx="18" cy="18" r="1.6" /></svg>
+              <div>
+                <h3>Export &amp; livraison</h3>
+                <p>Livraison à Ouagadougou sous 55 jours et export vers la sous-région.</p>
+              </div>
+            </article>
+            <article class="kl-why__item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V6a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z" /></svg>
+              <div>
+                <h3>Contact direct</h3>
+                <p>WhatsApp au +226 67 86 85 80 et ligne directe au +226 52 35 85 85.</p>
               </div>
             </article>
           </div>
         </div>
-      </div>
-    </section>
-    <section id="mot-du-president" class="sy-section sy-institution" aria-labelledby="president-title">
-      <div class="sy-wrap sy-institution-inner">
-        <figure class="sy-portrait">
-          <img src="/src/assets/images/klass-showroom-interieur.jpg" alt="Intérieur du showroom KLASS AUTOMOBILES à Ouaga 2000" width="900" height="1600" loading="lazy" />
+      </section>
+
+      <section class="kl-quote-band" id="mot-du-president" aria-labelledby="engagement-title">
+        <div class="kl-wrap">
+          <span class="kl-eyebrow" id="engagement-title">Notre engagement</span>
+          <blockquote class="kl-quote">« Acheter votre véhicule chez nous est simple et rapide. Vous faites votre choix parmi nos véhicules soigneusement sélectionnés, versez une avance de 50 %, et nous lançons votre commande. En seulement 55 jours, votre voiture est prête, avec tous les contrôles qualité effectués pour votre sécurité et votre confort. »</blockquote>
+          <p class="kl-sign">KLASS AUTOMOBILES<span>Votre partenaire pour rouler vers la réussite · Ouaga 2000</span></p>
+        </div>
+      </section>
+
+      <section class="kl-contact" id="nous-trouver" aria-labelledby="contact-title">
+        <figure class="kl-contact__photo">
+          <img src="/src/assets/images/klass-parc-exterieur.jpg" alt="Façade et parc du showroom KLASS AUTOMOBILES à Ouaga 2000, Ouagadougou" width="2048" height="1536" loading="lazy" decoding="async" />
         </figure>
-        <div>
-          <span class="sy-eyebrow">Notre engagement</span>
-          <h2 class="sy-h2 sy-sr-only" id="president-title">Notre engagement</h2>
-          <blockquote class="sy-quote">« Acheter votre véhicule chez nous est simple et rapide. Vous faites votre choix parmi nos véhicules soigneusement sélectionnés, versez une avance de 50 %, et nous lançons votre commande. En seulement 55 jours, votre voiture est prête, avec tous les contrôles qualité effectués pour votre sécurité et votre confort. »</blockquote>
-          <p class="sy-signature">KLASS AUTOMOBILES<span>Votre partenaire pour rouler vers la réussite · Ouaga 2000</span></p>
-        </div>
-      </div>
-    </section>
-    <section id="ils-nous-font-confiance" class="sy-section" aria-labelledby="confiance-title">
-      <div class="sy-wrap">
-        <div class="sy-section-head">
-          <div>
-            <span class="sy-eyebrow">Confiance</span>
-            <h2 class="sy-h2" id="confiance-title">Pourquoi choisir KLASS AUTOMOBILES</h2>
+        <div class="kl-contact__panel">
+          <span class="kl-eyebrow">Showroom &amp; contact</span>
+          <h2 class="kl-h2" id="contact-title">Nous trouver</h2>
+          <address class="kl-contact__address">
+            Ouaga 2000, en face de la Caisse Nationale d’Assurance Maladie Universelle<br />
+            Parcelle 07, lot 04, section ND, Secteur 15<br />
+            02 BP 5792 Ouagadougou 02, Burkina Faso
+          </address>
+
+          <ul class="kl-contact__list">
+            <li>
+              <small>WhatsApp</small>
+              <a href="https://wa.me/22667868580" target="_blank" rel="noopener noreferrer">+226 67 86 85 80</a>
+            </li>
+            <li>
+              <small>Ligne directe</small>
+              <a href="tel:+22652358585">+226 52 35 85 85</a>
+            </li>
+            <li>
+              <small>Horaires</small>
+              <b>Lun – Sam · 8h – 18h</b>
+            </li>
+            <li>
+              <small>Livraison</small>
+              <b>55 jours · avance 50 %</b>
+            </li>
+          </ul>
+
+          <div class="kl-contact__actions">
+            <button class="sy-btn sy-btn--primary" type="button" data-quote-open data-subject="Demande d’information">Demander des informations</button>
+            <a class="sy-btn sy-btn--ghost" href="https://wa.me/22667868580" target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp</a>
           </div>
-          <p class="sy-lead">La référence pour l’achat et l’exportation de véhicules toutes marques au Burkina Faso.</p>
         </div>
-        <div class="sy-grid sy-grid--3">
-          <article class="sy-trust-item">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-3.4 7-9V5l-7-3-7 3v7c0 5.6 7 9 7 9Z" /><path d="m9 12 2 2 4-4" /></svg>
-            <div><h3>Showroom à Ouaga 2000</h3><p>Un espace d’exposition en face de la CNAMU pour découvrir nos véhicules neufs et d’occasion.</p></div>
-          </article>
-          <article class="sy-trust-item">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3z" /><path d="M8 7V4h8v3M3 12h18" /></svg>
-            <div><h3>Toutes marques &amp; catégories</h3><p>Voitures, pick-up, 4x4, utilitaires, camions, engins BTP et agricoles (Changan, Jetour, Toyota, Kia, BYD, Geely, Mercedes-Benz…).</p></div>
-          </article>
-          <article class="sy-trust-item">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V6a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z" /></svg>
-            <div><h3>Contact direct</h3><p>WhatsApp au +226 67 86 85 80 et ligne directe au +226 52 35 85 85.</p></div>
-          </article>
-        </div>
-        <div class="sy-actions">
-          <button class="sy-btn sy-btn--primary" type="button" data-quote-open data-subject="Demande d’information">Demander des informations</button>
-        </div>
-      </div>
-    </section>
-    <section id="marques-et-collections" class="sy-section" aria-labelledby="marques-title">
-      <div class="sy-wrap">
-        <div class="sy-section-head">
-          <div>
-            <span class="sy-eyebrow">Sélection</span>
-            <h2 class="sy-h2" id="marques-title">Nos marques et collections</h2>
+      </section>
+
+      <section class="kl-brands" id="marques-et-collections" aria-labelledby="marques-title">
+        <div class="kl-wrap">
+          <div class="kl-brands__head">
+            <span class="kl-eyebrow" id="marques-title">Nos marques</span>
+            <a class="sy-link" href="catalogue.html">Voir les véhicules disponibles</a>
           </div>
-          <p class="sy-lead">Une sélection de marques représentées dans notre offre automobile.</p>
-        </div>
-        <h3 class="sy-h3">Collections</h3>
-        <div class="sy-brand-line" style="margin-top:16px">
-          <span class="sy-pill">Véhicules neufs</span>
-          <span class="sy-pill">Véhicules d’occasion</span>
-          <span class="sy-pill">Véhicules de luxe</span>
-          <span class="sy-pill">Accessoires automobiles</span>
-        </div>
-        <h3 class="sy-h3" style="margin-top:40px">Marques</h3>
-        <div class="sy-marquee" role="group" aria-label="Marques représentées">
-          <div class="sy-marquee__track">
-            <div class="sy-marquee__group">
-              <img src="/src/assets/images/brands/brand-audi.webp" alt="Audi" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-bmw.webp" alt="BMW" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-byd.webp" alt="BYD" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-changan.webp" alt="Changan" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-exeed.webp" alt="EXEED" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-honda.webp" alt="Honda" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-jetour.webp" alt="Jetour" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-land-rover.webp" alt="Land Rover" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-lexus.webp" alt="Lexus" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-mazda.webp" alt="Mazda" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-mercedes-benz.webp" alt="Mercedes-Benz" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-toyota.webp" alt="Toyota" width="140" height="40" />
-            </div>
-            <div class="sy-marquee__group" aria-hidden="true">
-              <img src="/src/assets/images/brands/brand-audi.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-bmw.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-byd.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-changan.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-exeed.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-honda.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-jetour.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-land-rover.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-lexus.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-mazda.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-mercedes-benz.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-toyota.webp" alt="" width="140" height="40" />
+          <div class="sy-marquee" role="group" aria-label="Marques représentées">
+            <div class="sy-marquee__track">
+              <div class="sy-marquee__group">
+                <img src="/src/assets/images/brands/brand-audi.webp" alt="Audi" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-bmw.webp" alt="BMW" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-byd.webp" alt="BYD" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-changan.webp" alt="Changan" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-exeed.webp" alt="EXEED" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-honda.webp" alt="Honda" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-jetour.webp" alt="Jetour" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-land-rover.webp" alt="Land Rover" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-lexus.webp" alt="Lexus" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-mazda.webp" alt="Mazda" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-mercedes-benz.webp" alt="Mercedes-Benz" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-toyota.webp" alt="Toyota" width="140" height="40" />
+              </div>
+              <div class="sy-marquee__group" aria-hidden="true">
+                <img src="/src/assets/images/brands/brand-audi.webp" alt="" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-bmw.webp" alt="" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-byd.webp" alt="" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-changan.webp" alt="" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-exeed.webp" alt="" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-honda.webp" alt="" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-jetour.webp" alt="" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-land-rover.webp" alt="" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-lexus.webp" alt="" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-mazda.webp" alt="" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-mercedes-benz.webp" alt="" width="140" height="40" />
+                <img src="/src/assets/images/brands/brand-toyota.webp" alt="" width="140" height="40" />
+              </div>
             </div>
           </div>
         </div>
-        <p class="sy-note" style="margin-top:24px">Consultez le <a class="sy-link" href="showroom.html">Showroom</a> pour découvrir le configurateur.</p>
-      </div>
-    </section>
+      </section>
+
+      <section class="kl-cta" aria-labelledby="cta-title">
+        <div class="kl-wrap kl-cta__inner">
+          <h2 class="kl-cta__title" id="cta-title">Prêt à rouler ?</h2>
+          <div class="kl-cta__actions">
+            <a class="sy-btn sy-btn--primary" href="https://wa.me/22667868580?text=Bonjour%20KLASS%20AUTOMOBILES%2C%20je%20souhaite%20commander%20une%20voiture." target="_blank" rel="noopener noreferrer">Commandez une voiture</a>
+            <a class="sy-btn sy-btn--ghost" href="catalogue.html">Explorer le catalogue</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
     <footer class="sy-footer" id="contact">
       <div class="sy-wrap">
         <div class="sy-footer-grid">
@@ -824,5 +1191,6 @@
 
         <script type="module" src="/src/site.js"></script>
     <script type="module" src="/src/main.ts"></script>
+    <script type="module" src="/src/home.js"></script>
   </body>
 </html>
