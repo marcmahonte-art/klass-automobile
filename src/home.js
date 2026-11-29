@@ -15,6 +15,7 @@ if (grid) {
   const textInput = document.querySelector('#kl-q');
   const typeSelect = document.querySelector('#kl-type');
   const brandSelect = document.querySelector('#kl-brand');
+  const colorSelect = document.querySelector('#kl-color');
 
   let activeCat = 'all';
 
@@ -35,6 +36,10 @@ if (grid) {
     }
 
     if (brandSelect && brandSelect.value && (card.dataset.brand || '') !== brandSelect.value) {
+      return false;
+    }
+
+    if (colorSelect && colorSelect.value && !(card.dataset.color || '').split(/\s+/).includes(colorSelect.value)) {
       return false;
     }
 
@@ -102,6 +107,9 @@ if (grid) {
       if (brandSelect) {
         brandSelect.value = '';
       }
+      if (colorSelect) {
+        colorSelect.value = '';
+      }
       setCat(cat);
       document.getElementById('arrivees')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
@@ -119,7 +127,7 @@ if (grid) {
     window.setTimeout(render, 0);
   });
 
-  [textInput, typeSelect, brandSelect].forEach((field) => {
+  [textInput, typeSelect, brandSelect, colorSelect].forEach((field) => {
     field?.addEventListener('input', () => {
       activeCat = 'all';
       render();
