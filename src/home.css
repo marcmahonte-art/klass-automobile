@@ -617,10 +617,20 @@
   font-size: 12px;
 }
 
-/* -------------------------------------------------------- 4. Configurateur */
+/* -------------------------------------------------------- 4. Showroom */
 
 .kl-runway {
   border-top: 1px solid var(--kl-line);
+}
+
+/* Accueil : vitrine uniquement — le panneau « Dans cette configuration »
+   reste dans le DOM pour le JS mais n'est pas affiché. */
+.kl-runway .rw__grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.kl-runway .rw__panel {
+  display: none;
 }
 
 /* ------------------------------------------------------------- 5. Étapes */
